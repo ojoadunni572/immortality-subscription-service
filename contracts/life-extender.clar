@@ -469,12 +469,12 @@
 )
 
 ;; Get next subscription ID
-(define-read-only (get-next-subscription-id))
+(define-read-only (get-next-subscription-id)
     (var-get next-subscription-id)
 )
 
 ;; Get service fee rates
-(define-read-only (get-service-rates))
+(define-read-only (get-service-rates)
     {
         service-fee-rate: (var-get service-fee-rate),
         cryonic-base-cost: (var-get cryonic-base-cost),
